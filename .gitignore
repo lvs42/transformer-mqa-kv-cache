@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Model weights / checkpoints (none are versioned)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Data downloaded at runtime
+data/
+input.txt
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
