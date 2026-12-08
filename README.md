@@ -96,7 +96,7 @@ Trabajo realizado en pareja para la asignatura *Minería de Textos* del Máster 
 
 ### Licencia
 
-PENDIENTE.
+Código bajo licencia [MIT](LICENSE). El código base del transformer procede de los materiales de la asignatura y pertenece a sus autores; la licencia cubre las modificaciones propias.
 
 ---
 
@@ -192,4 +192,4 @@ Pair project for the *Text Mining* course of the MSc in Data Science (University
 
 ### License
 
-PENDING.
+Code released under the [MIT License](LICENSE). The base transformer code comes from the course materials and belongs to its authors; the license covers the authors' own changes.
