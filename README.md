@@ -90,8 +90,7 @@ Ejecuta las celdas en orden. La primera celda fija la semilla (`set_seed(42)`) y
 
 ### Autoría
 
-- **Lucila Vázquez Soriano**
-- **Senén Martínez Andreu**
+**Lucila Vázquez Soriano**.
 
 Trabajo realizado en pareja para la asignatura *Minería de Textos* del Máster Universitario en Ciencia de Datos (Universidad de Alicante), curso 2025/26. El código base del transformer procede de los materiales de la asignatura; las modificaciones propias están marcadas con `# ===== CAMBIO =====`.
 
@@ -187,8 +186,7 @@ Run the cells in order. The first cell sets the seed (`set_seed(42)`) and enable
 
 ### Authors
 
-- **Lucila Vázquez Soriano**
-- **Senén Martínez Andreu**
+**Lucila Vázquez Soriano**.
 
 Pair project for the *Text Mining* course of the MSc in Data Science (University of Alicante), 2025/26. The base transformer code comes from the course materials; the authors' changes are marked with `# ===== CAMBIO =====`.
 
